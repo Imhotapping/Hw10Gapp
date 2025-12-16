@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="textSizeCongratulation_24sp">24sp</dimen>
+    <dimen name="cograpMargin_16dp">16dp</dimen>
+    <dimen name="ageTextSize_20sp">20sp</dimen>
+    <dimen name="dataTextSize_24sp">24sp</dimen>
+    <dimen name="dataMargin_32dp">32dp</dimen>
+    <dimen name="nameTextSize_18sp">18sp</dimen>
+    <dimen name="nameMargin_8dp">8dp</dimen>
+    <dimen name="nameEntryMargin_16dp">16dp</dimen>
+    <dimen name="ageTextSize_18sp">18sp</dimen>
+    <dimen name="ageMargin_8dp">8dp</dimen>
+    <dimen name="ageEntryMargin_32dp">32dp</dimen>
+    <dimen name="congratulateTextSize_18sp">18sp</dimen>
+</resources>

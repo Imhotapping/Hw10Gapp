@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Hw10Gapp</string>
+    <string name="happyBirthday">С днем рождения!</string>
+    <string name="yourAge">Возраст:</string>
+    <string name="name">Имя</string>
+    <string name="dataEntry">Введите данные</string>
+    <string name="nameEntry">Введите ваше имя</string>
+    <string name="age">Возраст</string>
+    <string name="ageEntry">Введите ваш возраст</string>
+    <string name="congratulate">Поздравить</string>
+</resources>
